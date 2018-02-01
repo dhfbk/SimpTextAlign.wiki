@@ -2,7 +2,7 @@ Preprocessing of [CSAS](http://www.italianlp.it/resources/paccss-it-parallel-cor
 
 Preprocessing of [SIMPITIKI](https://github.com/dhfbk/simpitiki) by running `ConvertSimpitiki`.
 
-Preprocessing of Terence dataset by running `ApplyFlags`.
+Preprocessing of Teacher dataset by running `ApplyFlags`.
 
 Preprocessing of data from Clic 2017 by running `ConvertFromClicFormat`.
 
